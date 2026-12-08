@@ -1,0 +1,5 @@
+-r requirements.txt
+scikit-learn==1.9.1
+scipy>=1.11
+matplotlib>=3.8
+tokenizers>=0.20

@@ -1,0 +1,34 @@
+{
+  "text_lengths": {
+    "min": 200,
+    "median": 266.0,
+    "p95": 601.0,
+    "max": 1002
+  },
+  "wilson95_accuracy": [
+    0.9156379763960855,
+    0.9469875442130798
+  ],
+  "correct_test": 919,
+  "sensitivity": [
+    {
+      "case_id": "5819442ef604edea372f",
+      "component": 1,
+      "other_inputs": "63 fixed at actual test object values; no renormalization on sweep",
+      "base_input": 0.5088949523659341,
+      "target": "6109100000",
+      "target_output_at_minus1": 0.3084607008924743,
+      "target_output_at_plus1": 0.4926367282639667
+    },
+    {
+      "case_id": "9d9d7648801d93ce3e34",
+      "component": 2,
+      "other_inputs": "63 fixed at actual test object values; no renormalization on sweep",
+      "base_input": -0.536370905973549,
+      "target": "9102110000",
+      "target_output_at_minus1": 0.9997864806535176,
+      "target_output_at_plus1": 0.0008635951981297677
+    }
+  ],
+  "note": "Sensitivity outside observed feature combinations is numerical behavior, not a physical change in product characteristics; test diagnostics do not retune the model."
+}

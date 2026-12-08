@@ -1,0 +1,13 @@
+{
+  "architecture": [
+    64,
+    32,
+    20
+  ],
+  "weights": 2740,
+  "rows_compared": 4927,
+  "ranking_matches": true,
+  "output_logit_scale": 0.1,
+  "native_training_iterations": 0,
+  "note": "Weights trained in Python, exported in Encog flat order. Numerical reconstruction checked. New project not run through NS GUI; old 18-24-12 native RPROP experiment is separate."
+}
